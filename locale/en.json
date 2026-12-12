@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session recycle bin",
+    "description": "Delete a conversation from a workspace into a recycle bin, then restore it or delete it permanently. Hover a session row in the sidebar and click the trash button, or use \"Move to recycle bin\" in the row's \"...\" menu; deleted conversations leave the workspace list. Open the recycle bin from the button above Settings at the sidebar foot: it lists the deleted sessions with Restore and Delete permanently actions, plus Empty recycle bin. Restoring returns a session to its saved place; permanent deletion erases its session log and its subagent transcripts from disk and cannot be undone. Permanent deletion also works for a session that is still loaded in the running app; that session merely keeps showing its loaded content until the app restarts. The recycle bin shares the app's archive set, so sessions archived with the built-in Archive action appear there too."
+  }
+}

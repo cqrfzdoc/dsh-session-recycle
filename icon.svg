@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Session recycle bin">
+  <defs>
+    <linearGradient id="bin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4c8dff"/>
+      <stop offset="1" stop-color="#2f6fed"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#bin)" opacity="0.14"/>
+  <g fill="none" stroke="url(#bin)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16.5 20.5h31"/>
+    <path d="M26 20.5v-3.2c0-1.2.95-2.1 2.1-2.1h7.8c1.15 0 2.1.9 2.1 2.1v3.2"/>
+    <path d="M20.6 20.5l1.9 26.7c.1 1.9 1.7 3.4 3.6 3.4h11.8c1.9 0 3.5-1.5 3.6-3.4l1.9-26.7"/>
+    <path d="M28.4 28.5v14M35.6 28.5v14"/>
+  </g>
+  <g fill="none" stroke="#2f6fed" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+    <path d="M47.5 42.5a9 9 0 1 0-2.6 6.3"/>
+    <path d="M47.5 35.8v6.8h-6.8"/>
+  </g>
+</svg>
